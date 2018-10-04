@@ -1,0 +1,1 @@
+The phrase of `Open Paper Project` is invented by @zixia on Sep 30, 2018.

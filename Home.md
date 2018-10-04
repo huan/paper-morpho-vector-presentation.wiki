@@ -23,4 +23,4 @@ An [[Open Paper]] Project, which I believe I'm the first person who decides to w
 1. Join the topic of the paper, and
 1. Write Pull Request to add his opinions to the paper.
 
-The [Open Paper]] project will list all contributors(who's PR had been accepted) as the authors of the paper.
+The [[Open Paper]] project will list all contributors(who's PR had been accepted) as the authors of the paper.

@@ -7,7 +7,7 @@ An [[Open Paper Project]], which I believe I'm the first person who decides to w
 1. Open for Pull Requests from the community, to add his opinions to the paper
 1. List all contributors(who's PR had been accepted) as the authors of the paper
 
-### Inherite from Open Source Project
+### Inherited from Open Source Project
 
 Yes, it's inherited from the concepts of "Open Source Project"
 
@@ -19,4 +19,4 @@ There's also some project called an "OPEN Open Source Project", like the [Level 
 
 ### Credit
 
-The phrase of `Open Paper Project` is invented by @zixia at Sep 30, 2018, because there was no result of the keywords "Open Paper Project" on [Google](https://www.google.com/search?q=open+paper+project).
+The phrase `Open Paper Project` is invented by @zixia, because there was no result of the keywords "Open Paper Project" from [Google](https://www.google.com/search?q=open+paper+project) on Sep 30, 2018.

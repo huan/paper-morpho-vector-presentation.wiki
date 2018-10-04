@@ -24,3 +24,5 @@ An [[Open Paper Project]], which I believe I'm the first person who decides to w
 1. Open for the new researcher who is interested in the paper topic to join
 1. Open for Pull Requests from the community, to add his opinions to the paper
 1. List all contributors(who's PR had been accepted) as the authors of the paper
+
+Learn more about the **Open Paper Project** from Wiki at <https://github.com/zixia/paper-morpho-vector-presentation/wiki/Open-Paper-Project>

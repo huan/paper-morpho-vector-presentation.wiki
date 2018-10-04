@@ -10,7 +10,7 @@ Welcome to the paper-morpheme-vector-presentation wiki!
     1. Inflectional Morpheme
         1. Suffix(Do not change word class)
 
-## WHAT IS AN OPEN-PAPER PROJECT?
+## WHAT IS AN OPEN PAPER PROJECT?
 
 I had become an Open Source fan after I was able to use the Internet at Tsinghua University since 1997.
 

@@ -1,5 +1,7 @@
 ### What is an `Open Paper Project`
 
+[![Open Paper Project](https://img.shields.io/badge/%20-Open%20Paper%20Project-brightgreen.svg)](https://github.com/zixia/paper-morpho-vector-presentation/wiki/Open-Paper-Project)
+
 An [[Open Paper Project]], which I believe I'm the first person who decides to write a paper like this, is a project that:
 
 1. Written in MarkDown on GitHub, like this: [A Mini Review of Word Embedding in Morpho](https://github.com/zixia/paper-morpho-vector-presentation)
